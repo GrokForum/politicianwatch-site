@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<title>DRAFT · Method · PoliticianWatch SA</title>
+<link rel="canonical" href="https://politicianwatch.grokforum.site/method/">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="draft" role="note"><p><strong>DRAFT.</strong> This site is an unfinished draft. Profiles cover elected representatives' public role only. Every item shows an evidence label; every item except an Unknown or Withheld (POPIA) one links a dated source. <a href="/privacy/">Privacy and corrections</a></p></div>
+<main id="main">
+<h1>Method</h1>
+<p><a href="/">Back to PoliticianWatch SA</a></p>
+<p>This page describes how PoliticianWatch SA is put together. It covers only what the published site actually does.</p>
+
+<section id="scope">
+<h2>1. Scope</h2>
+<p>The current pilot covers the City of Johannesburg councillors elected on 4 November 2026, as published in the Government Gazette. The site is a draft. It aims to be a neutral, sourced register of elected representatives in their public role. It is not linked to any political party, the Electoral Commission or any council.</p>
+</section>
+
+<section id="sources">
+<h2>2. Sources</h2>
+<p>Primary sources are the Electoral Commission (IEC) and the Government Gazette. The Johannesburg 2026 councillor roster is taken from Government Gazette 55741 (13 November 2026).</p>
+<p>City of Johannesburg official statements and newsroom pages are used for council information. If an official source has not yet published a fact, it is left Unknown. Nothing is guessed.</p>
+<p>Court judgments are taken from official court records. SAFLII is consulted by hand only and is never fetched automatically.</p>
+<p>Established news media can support a Reported fact. A public source list records which domains may be used, and at what tier.</p>
+<p>ElectionSePush may be linked. It is not scraped, and its data is not reused.</p>
+</section>
+
+<section id="profiles">
+<h2>3. How profiles are built</h2>
+<p>Each profile is a CV-style public-role record. It can include the gazetted name and seat, party, council, public offices, career and education, and court matters or reported allegations that concern the person's public life.</p>
+<p>Every item shows one of these evidence labels:</p>
+<ul>
+<li><strong>Confirmed</strong>: shown in an official or primary record.</li>
+<li><strong>Reported</strong>: reported by established news media or stated by a party.</li>
+<li><strong>Alleged</strong>: an allegation or charge that no court has decided. An allegation is not a finding.</li>
+<li><strong>Disputed</strong>: sources conflict, or a finding was challenged or set aside.</li>
+<li><strong>Unknown</strong>: not yet found in an allowed source. Nothing is guessed. Gaps are shown as visible placeholders.</li>
+<li><strong>Withheld (POPIA)</strong>: a source exists but carries personal details, so it is not published here. There is no link and the fact value is not shown.</li>
+</ul>
+<p>Every item except an Unknown or Withheld (POPIA) one also links to its source with a date.</p>
+<p>A news report or a court record is linked to a representative only when at least two details match.</p>
+<p>Each representative concerned will be offered a right of reply. Until a reply is recorded, an adverse item shows "Right of reply: pending".</p>
+</section>
+
+<section id="updates">
+<h2>4. How the site is updated</h2>
+<p>A scheduled nightly run starts at 01:30 UTC (03:30 SAST). It runs the tests, the data-quality gate, a render check, a site build and a site check.</p>
+<p>A publish step copies a successful build to the public site only when the run is on the main branch and the publish flag is on. Otherwise the night records a check of whatever is already live, and publishes nothing.</p>
+</section>
+
+<section id="limits">
+<h2>5. Neutrality, limits and corrections</h2>
+<p>The site uses a factual tone. Profiles cover a representative's public role only. The site never publishes home addresses, identity numbers, personal phone numbers or personal e-mail addresses, family members who are not public figures, or health information.</p>
+<p><abbr title="Errors and omissions excepted">E&amp;OE</abbr>. Findings are subject to the source data. Confirmed errors will be retracted.</p>
+<p>To report an error or ask for a correction, e-mail <a href="mailto:privacy@grokforum.site">privacy@grokforum.site</a>. Please give the page link and the item you mean. Do not send identity numbers, phone numbers or home addresses. See also <a href="/privacy/">Privacy and corrections</a>.</p>
+</section>
+</main>
+<footer><p>PoliticianWatch SA (draft) · <a href="/">Home</a> · <a href="/method/">Method</a> · <a href="/privacy/">Privacy and corrections</a> · Build B20261201T123846Z</p><p><abbr title="Errors and omissions excepted">E&amp;OE</abbr>. Findings are subject to the source data. Our methodology is published on the <a href="/method/">method</a> page. Report errors to <a href="mailto:privacy@grokforum.site">privacy@grokforum.site</a>; confirmed errors will be retracted.</p><p><a href="https://watch.grokforum.site/">Part of the Watch network — watch.grokforum.site</a></p></footer>
+</body>
+</html>
