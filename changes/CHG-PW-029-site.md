@@ -1,0 +1,20 @@
+# CHG-PW-029 — Site-wide data-refresh health line (published tree)
+
+**Status:** DRAFT (branch `rfc/CHG-PW-029-health-line`; merge and deploy gated)
+**Environment:** DEV — public site repository, cut from `origin/main` at `ce81d791ab282caac33b1690e406041d5d9fa3be`. Built from GrokForum/politicianwatch-sa `CHG-PW-029` at `19d40352309f77e4d272879262741b971c8f6242`. The data-refresh stamp is `2026-12-05T11:19:42+02:00` (last data publish), not a new deploy clock. Does not point at a production host. Merge and deploy stay gated until a named owner GO.
+**Pre-change SHA:** `ce81d791ab282caac33b1690e406041d5d9fa3be`.
+**Date:** 5 Dec 2026 (Africa/Johannesburg)
+
+Rollback is git. The live site is unchanged until a named deploy GO.
+
+## Goal
+
+Carry the CHG-PW-029 health line in this published tree. Expected cadence is nightly (stale after 30 hours). A later nightly or other publish must leave `changes/` in place: rsync `--delete` must `--exclude changes/` (and licence files, `CNAME`, `README.md`, `.git`) and must not use `--delete-excluded`. `_config.yml` excludes `changes/` from Pages.
+
+## What stays
+
+Indexing off. CNAME untouched. No new tracker.
+
+## Sign-off
+
+Merge and deploy each need a named owner GO on a reviewed head.
