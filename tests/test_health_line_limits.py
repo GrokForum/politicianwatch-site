@@ -64,6 +64,7 @@ def test_health_line_js_is_limited() -> None:
                 assert stamp in vis, (path, stamp)
     wording = (ROOT / 'privacy/index.html').read_text(encoding="utf-8")
     assert PRIVACY in _visible(wording)
+    assert "without it.." not in _visible(wording)
 
     css = (ROOT / "assets/site.css").read_text(encoding="utf-8")
     assert re.search(r"\.health-line\s*\{[^}]*display\s*:\s*none", css) is None
