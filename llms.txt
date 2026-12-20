@@ -1,0 +1,22 @@
+# PoliticianWatch SA
+
+> Neutral, sourced public-role profiles of South Africa's elected representatives and CoalitionWatch records for the eight metropolitan municipalities. Every fact carries an evidence label and dated source link; placeholders mark gaps.
+
+- Status: DRAFT (not indexed; robots.txt Disallow: /; noindex, nofollow)
+- Licence: Software: AGPL-3.0. Data and text: CC BY-SA 4.0. Closed or proprietary use requires a written agreement (see COMMERCIAL.md). Official and third-party source material remains under its own terms.
+- Static HTML with one same-origin health-line script. Drafts are labelled. Findings are subject to the source data (E&OE).
+- Contact: privacy@grokforum.site
+
+## Key pages
+
+- Home: https://politicianwatch.grokforum.site/
+- Coalitions and mayoral teams: https://politicianwatch.grokforum.site/coalitions/
+- Methodology: https://politicianwatch.grokforum.site/method/
+- Privacy and corrections: https://politicianwatch.grokforum.site/privacy/
+- Sitemap: https://politicianwatch.grokforum.site/sitemap.xml
+
+## Machine-readable endpoints
+
+- Site manifest: https://politicianwatch.grokforum.site/manifest.json
+- Watch network dataset catalogue: https://watch.grokforum.site/data/index.json
+- Shared SA geography key (geo-v1.0.0, mdb_vintage 2021): https://watch.grokforum.site/data/v1/geo/manifest.json
