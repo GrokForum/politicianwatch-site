@@ -11,6 +11,7 @@
 
 - Home: https://politicianwatch.grokforum.site/
 - Coalitions and mayoral teams: https://politicianwatch.grokforum.site/coalitions/
+- Weekly updates: https://politicianwatch.grokforum.site/updates/
 - Methodology: https://politicianwatch.grokforum.site/method/
 - Privacy and corrections: https://politicianwatch.grokforum.site/privacy/
 - Sitemap: https://politicianwatch.grokforum.site/sitemap.xml
