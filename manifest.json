@@ -22,7 +22,7 @@
   "generated_at_sast": "2026-12-29T15:03:59+02:00",
   "data_refreshed_sast": "2026-12-28T10:53:56+02:00",
   "data_cadence": "weekly",
-  "commit": "13ea153d60439e6f73189729a890765685c1864e",
+  "commit": "943ecef03e8664813a757bdbab0a7e1e4747fc04",
   "profiles": 1165,
   "coalitions": {
     "metros": 8,
@@ -1227,7 +1227,7 @@
     "index.html": "cd7fba51471dc4ecfb59011f6bb2b7d31f96fd9d8de0d480980a19bf3c08d500",
     "llms.txt": "30e238f4ef172a5fbf021a01bc0eb88c09db60fac680136e03bfceb2ed30e43a",
     "method/index.html": "d1c1fea2c0a6d2ce67419022421ea1921374997b86ed82ae996a99c0e66b1c5e",
-    "privacy/index.html": "fef5e359203291a74e6a51be1886af78f429ce9befdcca205185fb68388ccee5",
+    "privacy/index.html": "ac03c2141a9ed3bd5fdbfe744c0c6be1059f109023083e5818c6173dd1db46b0",
     "profiles/abas-sbongiseni-ntinga/index.html": "73d17bd9cf57e00e530d1db335b78eb35f3bb29308dff077ac1460824402135b",
     "profiles/abdul-naim-khan/index.html": "a8de3284c9afab7ed44bc1affd9ae3999c2520f29e16f03eba8fa0922bbf1434",
     "profiles/abdulkader-zakaria-mohammed-iqbal-elyas/index.html": "4b0db9b62231d555ba4baeeea6aa44b84b60eec13daaec64847d2048943669ac",
