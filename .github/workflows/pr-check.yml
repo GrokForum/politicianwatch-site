@@ -5,6 +5,10 @@ name: Pull request check
 on:
   pull_request:
     branches: [main]
+  # publishing branches are checked on push, so the result is reported
+  # even when the pull request from the branch is opened by a workflow token.
+  push:
+    branches: ["publish/*"]
   workflow_dispatch:
 
 permissions:
@@ -49,6 +53,9 @@ jobs:
               parts = path.replace(os.sep, "/").lower().split("/")
               for part in parts:
                   if part.endswith(".env") or part.startswith(".env.") or ".env." in part:
+                      return True
+                  # ENV.production and .envrc are local environment files too.
+                  if part.startswith("env.") or part == ".envrc" or part.startswith(".envrc."):
                       return True
                   if part in {"drafts-local", "secrets"}:
                       return True

@@ -53,7 +53,7 @@ def init(root):
 
 def test_triggers_timeout_and_per_pull_request_concurrency():
     doc = load()
-    assert doc["on"] == {"pull_request": {"branches": ["main"]}, "workflow_dispatch": None}
+    assert doc["on"] == {"pull_request": {"branches": ["main"]}, "push": {"branches": ["publish/*"]}, "workflow_dispatch": None}
     assert job()["name"] == "pr-check / build-and-test"
     assert job()["runs-on"] == "ubuntu-latest"
     assert job()["timeout-minutes"] == 20
@@ -105,6 +105,11 @@ def test_clean_checkout_is_accepted(tmp_path):
     ".env",
     ".env.production",
     "production.env",
+    "ENV.production",
+    "nested/env.production",
+    ".envrc",
+    "nested/.ENVRC",
+    ".envrc.local",
     "nested/.ENV",
     "drafts-local/note.md",
     "nested/drafts-local/note.md",
