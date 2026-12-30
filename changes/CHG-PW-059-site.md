@@ -15,7 +15,7 @@ Allow this repository to make its pull-request check a required status check on 
 
 ## What changes
 
-- .github/workflows/pr-check.yml: also runs on pushes to publish/* branches, so the check result is reported for the publishing commit even when the pull request from that branch is opened by a workflow token. The local-only file guard also rejects ENV.production, .envrc and .envrc.* files.
+- .github/workflows/pr-check.yml: also runs on pushes to publish/* branches, so the check result is reported for the publishing commit even when the pull request from that branch is opened by a workflow token. The local file guard also rejects ENV.production, .envrc and .envrc.* files.
 - .github/workflows/publish-pr.yml: on a push to publish/<run id>-<attempt>, opens a pull request from that branch to main if none is open. It has pull-requests: write and contents: read, and never merges, pushes or deploys.
 - tests/test_pr_check.py and tests/test_publish_pr.py: tests for the triggers, the guard and the new workflow.
 - changes/CHG-PW-059-site.md: this record.
