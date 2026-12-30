@@ -1,0 +1,47 @@
+# open a pull request to main for each publishing branch.
+# The publishing workflow in politicianwatch-sa pushes the publishing commit to
+# publish/<run id>-<attempt>. This workflow opens the pull request from that branch to
+# main. It never merges, pushes or deploys: the publishing workflow merges only after the
+# pull-request check has passed on the same commit.
+name: Open publishing pull request
+
+on:
+  push:
+    branches: ["publish/*"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-pr-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  open-pull-request:
+    name: publish-pr / open-pull-request
+    if: ${{ github.repository == 'GrokForum/politicianwatch-site' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - name: Open the pull request if none is open
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.ref_name }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          if [[ ! "$BRANCH" =~ ^publish/[0-9]+-[0-9]+$ ]]; then
+            echo "::error::${BRANCH} is not a publishing branch"
+            exit 1
+          fi
+          existing="$(gh pr list --repo "$REPO" --head "$BRANCH" --base main --state open --json number --jq '.[].number')"
+          if [ -n "$existing" ]; then
+            echo "Pull request already open for ${BRANCH}: ${existing}"
+            exit 0
+          fi
+          gh pr create --repo "$REPO" --base main --head "$BRANCH" \
+            --title "Publish ${BRANCH}" \
+            --body "Publishing commit from ${BRANCH}. It reaches main only after the pull-request check passes on this commit."
